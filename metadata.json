@@ -1,0 +1,6 @@
+{
+  "name": "Hearts Club",
+  "description": "Real-time multiplayer Hearts card game crafted for one-handed phone play with live tables, invite codes, smart bots, and classic parlor rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

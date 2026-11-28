@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: #092418;
+    color: #f5f1e8;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+
+/* Tactile felt table depth overlay */
+.felt-vignette {
+  background: radial-gradient(
+    ellipse at 50% 42%,
+    rgba(19, 92, 57, 0.35) 0%,
+    rgba(11, 56, 35, 0.62) 55%,
+    rgba(6, 28, 18, 0.92) 100%
+  );
+}
+
+/* Playing card subtle linen shadow */
+.card-elevation {
+  box-shadow:
+    0 2px 5px rgba(0, 0, 0, 0.28),
+    0 8px 18px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.card-elevation-selected {
+  box-shadow:
+    0 0 0 2px #d4a24c,
+    0 12px 26px rgba(0, 0, 0, 0.44),
+    0 0 18px rgba(212, 162, 76, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
