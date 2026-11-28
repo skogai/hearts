@@ -9,7 +9,7 @@ import type { ClientMessage, ServerMessage } from './src/shared/hearts.ts';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const PORT = Number(process.env.PORT) || 3003;
+const PORT = Number(process.env.PORT) || 4317;
 const IS_PROD = process.env.NODE_ENV === 'production';
 
 async function startServer() {
